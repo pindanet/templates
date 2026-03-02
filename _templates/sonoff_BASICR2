@@ -10,7 +10,6 @@ template: '{"NAME":"Sonoff BASICR2","GPIO":[17,255,255,255,0,0,0,0,21,56,0,0,0],
 link: https://www.walmart.com/ip/SONOFF-BasicR2-10A-Smart-WiFi-Wireless-Light-Switch-Universal-DIY-Module-Home-Automation-Solution-Works-Alexa-Google-Assistant-IFTTT-No-Hub-Required/1526526331
 link2: https://www.banggood.com/SONOFF-Basic-10A-2200W-WIFI-Wireless-Smart-Switch-Remote-Control-Socket-APP-Timer-p-1019971.html
 link3: https://www.aliexpress.com/af/basicr2.html
-link4: https://mediarath.de/search?q=%22Sonoff%2BBasic%2BR2%22
 mlink: https://itead.cc/product/sonoff-basicr2/
 ---
 
@@ -26,6 +25,10 @@ Unlike GPIO3, the GPIO2 PCB contact is not prepared for a pin. You will need to 
 * GPIO2 = IO2 (no pullup)
 * GPIO12 = RELAY
 * GPIO13 = LED1
+
+**Note:**
+
+The pad labelled KEY is connected to GPIO0. This may be useful if trying to connect an external button to control the relay. 
 
 ## V1.0
 [<img src="https://camo.githubusercontent.com/7ee22f14cc707c04fa8ac357e4dd2a05da63852e/68747470733a2f2f7331352e64697265637475706c6f61642e6e65742f696d616765732f3138313132382f76653971673936382e6a7067" height="200" alt="label">

@@ -18,7 +18,7 @@ build: tasmota32-lvgl
 
 Use the tasmota32-lvgl image when flashing.
 
-The following contents should be copied to the filesystem as display.ini
+The following contents should be copied to the filesystem as `display.ini`
 
 ```lua
 :H,ILI9341,240,320,16,SPI,1,*,*,*,*,*,*,*,40
@@ -197,7 +197,7 @@ def dropdown_changed_cb(obj, event)
 
     var modes = ['Auto', 'Boost', 'On', 'Off', 'Adv', 'Day' ]
 
-    var code = event.code
+    var code = event.get_code()
 
     if code == lv.EVENT_VALUE_CHANGED
        print("Dropdown code :", code )
